@@ -1,0 +1,15 @@
+{
+  "name": "tx-sender-test",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@drift-labs/sdk": "v2.136.0-beta.5"
+  }
+}
